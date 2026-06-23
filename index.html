@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Wealth Genius - Your Trusted Partner in Wealth Creation & Investment Advisory</title>
+  <meta name="description" content="Helping individuals and families achieve their financial goals through smart investing, mutual funds, equity trading, SIP, and customized financial planning solutions.">
+  <meta name="keywords" content="Wealth Genius, wealth creation, mutual funds, SIP, financial planning, trading guidance, demat account, Parshva Shah, Ahmedabad finance">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Local Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="#home" class="logo" id="nav-logo">
+          <div class="logo-box">WG</div>
+          <span>Wealth Genius</span>
+        </a>
+        <div class="nav-links" id="nav-links-menu">
+          <a href="#home" class="nav-link active" id="link-home">Home</a>
+          <a href="#services" class="nav-link" id="link-services">Services</a>
+          <a href="#calculator" class="nav-link" id="link-calc">SIP Calculator</a>
+          <a href="#blog" class="nav-link" id="link-blog">Blog</a>
+          <a href="#about" class="nav-link" id="link-about">About Us</a>
+          <a href="#contact" class="nav-link" id="link-contact">Contact Us</a>
+        </div>
+        <div class="nav-cta">
+          <a href="tel:+919326105284" class="nav-phone" id="phone-cta">
+            <i class="fas fa-phone"></i>
+            <span>+91 93261 05284</span>
+          </a>
+          <a href="#contact" class="btn btn-primary" id="consultation-cta" style="padding: 10px 20px; font-size: 13px;">Book Consultation</a>
+          <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle light/dark theme">
+            <i class="fas fa-moon"></i>
+            <i class="fas fa-sun"></i>
+          </button>
+        </div>
+        <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle mobile menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu-drawer">
+      <a href="#home" class="mobile-nav-link active">Home</a>
+      <a href="#services" class="mobile-nav-link">Services</a>
+      <a href="#calculator" class="mobile-nav-link">SIP Calculator</a>
+      <a href="#blog" class="mobile-nav-link">Blog</a>
+      <a href="#about" class="mobile-nav-link">About Us</a>
+      <a href="#contact" class="mobile-nav-link">Contact Us</a>
+      <a href="tel:+919326105284" style="display: flex; align-items: center; gap: 8px; color: var(--text-muted);"><i class="fas fa-phone"></i> Call Us</a>
+      <a href="#contact" class="btn btn-primary" style="margin-top: 8px;">Book Consultation</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME SLIDE -->
+    <div class="slide active" data-slide="home">
+      <!-- HOME SECTION -->
+      <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content fade-in">
+            <div class="badge">
+              <span class="badge-dot"></span>
+              <span>Trusted by 250+ clients across India</span>
+            </div>
+            <h1>Wealth Genius</h1>
+            <p class="hero-tagline">Your Trusted Partner in Wealth Creation</p>
+            <p class="hero-desc">Helping individuals and families achieve their financial goals through smart investing, structured financial planning, and customized wealth management solutions.</p>
+            <div class="hero-btns">
+              <a href="https://a.aonelink.in/ANGOne/y64smc5" target="_blank" rel="noopener" class="btn btn-accent" id="hero-demat-btn">Open Demat Account <i class="fas fa-arrow-right"></i></a>
+              <a href="#contact" class="btn btn-outline" id="hero-consult-btn">Book Free Consultation</a>
+            </div>
+          </div>
+          <div class="hero-visual fade-in">
+            <div class="visual-bg"></div>
+            <div class="visual-card">
+              <div class="visual-header">
+                <span class="visual-logo">WG Portfolio</span>
+                <i class="fas fa-chart-pie" style="color: var(--accent);"></i>
+              </div>
+              <p class="visual-balance">Total Growth Portfolio</p>
+              <p class="visual-amount">₹1,24,50,000</p>
+              <div class="visual-growth">
+                <i class="fas fa-arrow-trend-up"></i>
+                <span>+18.4% p.a.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="stats" id="stats-counter">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card fade-in" id="stat-clients">
+            <i class="fas fa-users"></i>
+            <div class="stat-value">250+</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div class="stat-card fade-in" id="stat-aum">
+            <i class="fas fa-landmark"></i>
+            <div class="stat-value">&#8377;15+ Cr</div>
+            <div class="stat-label">Assets Under Management</div>
+          </div>
+          <div class="stat-card fade-in" id="stat-exp">
+            <i class="fas fa-award"></i>
+            <div class="stat-value">5+</div>
+            <div class="stat-label">Years of Market Experience</div>
+          </div>
+          <div class="stat-card fade-in" id="stat-consults">
+            <i class="fas fa-file-alt"></i>
+            <div class="stat-value">1000+</div>
+            <div class="stat-label">Successful Consultations</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners" id="partners-associated">
+      <div class="container">
+        <p class="partners-label">Associated Partners</p>
+        <div class="partners-list">
+          <span class="partner-name">Angel One</span>
+          <span class="partner-name">NJ Wealth</span>
+          <span class="partner-name">HDFC Life</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose" id="why-choose-us">
+      <div class="container">
+        <div class="section-title">
+          <h2>Why Choose Wealth Genius</h2>
+          <p>We combine expertise, transparency, and personalized attention to deliver exceptional financial outcomes.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card fade-in">
+            <div class="why-icon"><i class="fas fa-bullseye"></i></div>
+            <h3>Personalized Financial Planning</h3>
+            <p>Every portfolio is structured after detailing your short-term and long-term targets, risk tolerance, and savings rate.</p>
+          </div>
+          <div class="why-card fade-in">
+            <div class="why-icon"><i class="fas fa-chart-bar"></i></div>
+            <h3>Expert Market Research</h3>
+            <p>We rely on thorough macroeconomic trends, company fundamentals, and valuation analysis rather than trends and hype.</p>
+          </div>
+          <div class="why-card fade-in">
+            <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Professional Investment Guidance</h3>
+            <p>Certified advice to allocate capital efficiently, cut unnecessary expenses, and optimize for long-term taxation savings.</p>
+          </div>
+          <div class="why-card fade-in">
+            <div class="why-icon"><i class="fas fa-piggy-bank"></i></div>
+            <h3>Long-Term Wealth Creation Focus</h3>
+            <p>Harness the compounding effect. We focus on building consistency and patience rather than intraday speculation.</p>
+          </div>
+          <div class="why-card fade-in">
+            <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Transparent & Client-Centric</h3>
+            <p>No hidden commissions or complicated terms. Clear updates on performance, asset allocations, and rebalancing recommendations.</p>
+          </div>
+          <div class="why-card fade-in">
+            <div class="why-icon"><i class="fas fa-layer-group"></i></div>
+            <h3>One-Stop Financial Solutions</h3>
+            <p>From opening a basic Demat account to finding the optimal mortgage loan or setting up complex SWP portfolios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="services-preview" id="services-preview-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Services</h2>
+          <p>Comprehensive financial solutions tailored to your unique needs and goals.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-wallet"></i></div>
+            <h3>Demat Account Opening</h3>
+            <p>Start your investing journey with zero hassle. Seamless documentation setup with major brokers like Angel One.</p>
+            <a href="#services" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+          </div>
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Equity & Trading Guidance</h3>
+            <p>Receive strategic insights, research reports, and technical setups to trade equities safely and methodically.</p>
+            <a href="#services" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+          </div>
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-piggy-bank"></i></div>
+            <h3>Mutual Fund Advisory</h3>
+            <p>Build disciplined portfolios through SIP, SWP, and optimized lumpsum allocations in top-performing funds.</p>
+            <a href="#services" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+          </div>
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+            <h3>Portfolio Management Support</h3>
+            <p>Keep track of your total allocations. Periodic rebalancing advice to control downside risks and maximize returns.</p>
+            <a href="#services" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+          </div>
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-calculator"></i></div>
+            <h3>Financial Planning</h3>
+            <p>Comprehensive roadmap planning for retirement corpuses, child education funds, and emergency provisions.</p>
+            <a href="#services" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+          </div>
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-receipt"></i></div>
+            <h3>Tax Planning</h3>
+            <p>Reduce tax liabilities using ELSS, optimized insurances, and other tax-deductible financial instruments.</p>
+            <a href="#services" class="service-link">Learn more <i class="fas fa-chevron-right"></i></a>
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 50px;">
+          <a href="#services" style="display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--primary);" id="view-all-services-link">View all services <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>What Our Clients Say</h2>
+          <p>Real stories from real clients who have transformed their financial future.</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card fade-in">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Excellent guidance and support throughout my investment journey. Parshva's research and regular reviews helped me understand market cycles better. Highly recommended."</p>
+            <div class="testimonial-author-info">
+              <p class="testimonial-author">Rajesh Patel</p>
+              <p class="testimonial-role">Business Owner</p>
+            </div>
+          </div>
+          <div class="testimonial-card fade-in">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Professional service and clear investment strategies. Wealth Genius helped me organize my finances, setup SIPs, and plan my future home purchase goals effectively."</p>
+            <div class="testimonial-author-info">
+              <p class="testimonial-author">Priya Sharma</p>
+              <p class="testimonial-role">IT Professional</p>
+            </div>
+          </div>
+          <div class="testimonial-card fade-in">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Great support in mutual fund and stock market investments. Always available for queries and very patient in explaining complex financial jargon to novices."</p>
+            <div class="testimonial-author-info">
+              <p class="testimonial-author">Amit Desai</p>
+              <p class="testimonial-role">Doctor</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick CTA -->
+    <section class="cta-section" id="quick-cta-banner">
+      <div class="container">
+        <h2>Ready to Start Your Wealth Creation Journey?</h2>
+        <p>Book a free consultation today and take the first step toward financial freedom.</p>
+        <a href="#contact" class="btn btn-white" id="cta-button-cons">Book Free Consultation <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </div>
+
+  <!-- SERVICES SLIDE -->
+  <div class="slide" data-slide="services">
+    <!-- SERVICES SECTION (FULL PAGE DETAIL) -->
+    <section id="services" class="services-full">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Services</h2>
+          <p>Comprehensive financial solutions designed to help you build, protect, and grow your wealth. From account opening to advanced portfolio management, we cover every aspect of your financial journey.</p>
+        </div>
+        <div class="services-full-grid">
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-wallet"></i></div>
+              <h3>Demat Account Opening</h3>
+            </div>
+            <p>Open your trading and investment account seamlessly with our expert assistance. We help clients complete documentation, activation, and setup quickly for a hassle-free experience.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Paperless account opening</li>
+              <li><i class="fas fa-check-circle"></i> Expert documentation assistance</li>
+              <li><i class="fas fa-check-circle"></i> Quick activation & setup</li>
+              <li><i class="fas fa-check-circle"></i> Multiple broker options</li>
+            </ul>
+            <a href="https://a.aonelink.in/ANGOne/y64smc5" target="_blank" rel="noopener" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-chart-line"></i></div>
+              <h3>Equity & Trading Guidance</h3>
+            </div>
+            <p>Receive market insights, stock research, technical analysis, and strategic guidance to make informed investment decisions while managing risk effectively.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Daily market insights</li>
+              <li><i class="fas fa-check-circle"></i> Technical analysis reports</li>
+              <li><i class="fas fa-check-circle"></i> Risk management strategies</li>
+              <li><i class="fas fa-check-circle"></i> Entry & exit guidance</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-piggy-bank"></i></div>
+              <h3>Mutual Fund Advisory (SIP & Lumpsum)</h3>
+            </div>
+            <p>We help you select suitable mutual funds based on your goals, risk profile, and investment horizon. Services include SIP planning, SWP strategies, and lump sum investments.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Goal-based fund selection</li>
+              <li><i class="fas fa-check-circle"></i> SIP planning & optimization</li>
+              <li><i class="fas fa-check-circle"></i> SWP income strategies</li>
+              <li><i class="fas fa-check-circle"></i> Portfolio rebalancing</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-briefcase"></i></div>
+              <h3>Portfolio Management Support</h3>
+            </div>
+            <p>Get assistance in tracking, reviewing, and optimizing your investment portfolio for better asset allocation and long-term growth.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Regular portfolio reviews</li>
+              <li><i class="fas fa-check-circle"></i> Asset allocation optimization</li>
+              <li><i class="fas fa-check-circle"></i> Performance tracking</li>
+              <li><i class="fas fa-check-circle"></i> Rebalancing recommendations</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-magnifying-glass-chart"></i></div>
+              <h3>Market Research & Analysis</h3>
+            </div>
+            <p>Access detailed market studies, sector analysis, stock screening, technical analysis, and investment opportunities identified through extensive research.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Sector-wise analysis</li>
+              <li><i class="fas fa-check-circle"></i> Stock screening tools</li>
+              <li><i class="fas fa-check-circle"></i> Technical research reports</li>
+              <li><i class="fas fa-check-circle"></i> Investment opportunity alerts</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-calculator"></i></div>
+              <h3>Financial Planning</h3>
+            </div>
+            <p>Goal-based financial planning for retirement, education, wealth creation, and major life milestones to help secure your future.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Retirement planning</li>
+              <li><i class="fas fa-check-circle"></i> Education fund planning</li>
+              <li><i class="fas fa-check-circle"></i> Wealth creation roadmaps</li>
+              <li><i class="fas fa-check-circle"></i> Emergency fund strategies</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-receipt"></i></div>
+              <h3>Tax Planning</h3>
+            </div>
+            <p>Optimize your tax savings through proper investment planning using ELSS, insurance, retirement products, and other tax-efficient strategies.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> ELSS mutual fund planning</li>
+              <li><i class="fas fa-check-circle"></i> Insurance-based tax savings</li>
+              <li><i class="fas fa-check-circle"></i> Retirement product guidance</li>
+              <li><i class="fas fa-check-circle"></i> Annual tax optimization</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-landmark"></i></div>
+              <h3>Fixed Deposits</h3>
+            </div>
+            <p>Safe and stable investment solutions through fixed deposits offering competitive returns and capital protection.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Compare FD rates across banks</li>
+              <li><i class="fas fa-check-circle"></i> Corporate FD guidance</li>
+              <li><i class="fas fa-check-circle"></i> Tenure optimization</li>
+              <li><i class="fas fa-check-circle"></i> Capital protection focus</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service-full-card fade-in" style="grid-column: 1 / -1;">
+            <div class="service-full-header">
+              <div class="service-full-icon"><i class="fas fa-credit-card"></i></div>
+              <h3>All Types of Loans</h3>
+            </div>
+            <p>Assistance with Personal Loans, Home Loans, Business Loans, Loan Against Property, Education Loans, Vehicle Loans, and other financing solutions.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Personal & home loans</li>
+              <li><i class="fas fa-check-circle"></i> Business loan advisory</li>
+              <li><i class="fas fa-check-circle"></i> Loan against property</li>
+              <li><i class="fas fa-check-circle"></i> Education & vehicle loans</li>
+            </ul>
+            <a href="#contact" class="btn-text">Get started <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- SIP CALCULATOR SLIDE -->
+  <div class="slide" data-slide="calculator">
+    <!-- SIP CALCULATOR SECTION -->
+    <section id="calculator" class="calculator-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>SIP Wealth Calculator</h2>
+          <p>Estimate the growth of your investments by choosing your systematic monthly deposit amount, expected return, and investment duration.</p>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <!-- Monthly Investment -->
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <span class="calc-label">Monthly Investment</span>
+                <span class="calc-value-badge" id="calc-val-monthly">₹25,000</span>
+              </div>
+              <input type="range" class="calc-slider" id="calc-slider-monthly" min="500" max="100000" step="500" value="25000">
+            </div>
+            <!-- Return Rate -->
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <span class="calc-label">Expected Return Rate (p.a.)</span>
+                <span class="calc-value-badge" id="calc-val-returns">12%</span>
+              </div>
+              <input type="range" class="calc-slider" id="calc-slider-returns" min="1" max="30" step="0.5" value="12">
+            </div>
+            <!-- Duration -->
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <span class="calc-label">Time Period</span>
+                <span class="calc-value-badge" id="calc-val-years">10 Years</span>
+              </div>
+              <input type="range" class="calc-slider" id="calc-slider-years" min="1" max="30" step="1" value="10">
+            </div>
+          </div>
+          <div class="calc-results">
+            <div>
+              <div class="calc-result-row">
+                <span class="calc-result-label">Invested Amount</span>
+                <span class="calc-result-value" id="calc-res-invested">₹30,000,00</span>
+              </div>
+              <div class="calc-result-row">
+                <span class="calc-result-label">Est. Returns</span>
+                <span class="calc-result-value" id="calc-res-gain">₹28,09,165</span>
+              </div>
+            </div>
+            <div class="calc-result-row" style="border-top: 1.5px solid var(--border); padding-top: 24px;">
+              <span class="calc-result-label" style="font-weight: 700; color: var(--text);">Total Value</span>
+              <span class="calc-result-value highlight" id="calc-res-total">₹58,09,165</span>
+            </div>
+            <a href="#contact" class="btn btn-accent" style="width: 100%; margin-top: 8px;">Invest in this plan <i class="fas fa-piggy-bank"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- BLOG SLIDE -->
+  <div class="slide" data-slide="blog">
+    <!-- BLOG SECTION -->
+    <section id="blog" class="blog-categories">
+      <div class="container">
+        <div class="section-title">
+          <h2>Market Insights & Financial Knowledge</h2>
+          <p>Stay informed with expert analysis, market updates, and practical financial wisdom to make smarter investment decisions.</p>
+        </div>
+        
+        <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 24px;">Browse by Category</h3>
+        <div class="categories-grid" id="blog-category-filter">
+          <div class="category-card active" data-category="all">
+            <i class="fas fa-list"></i>
+            <h4>All Categories</h4>
+            <span>6 articles</span>
+          </div>
+          <div class="category-card" data-category="market-analysis">
+            <i class="fas fa-chart-line"></i>
+            <h4>Stock Market Analysis</h4>
+            <span>2 articles</span>
+          </div>
+          <div class="category-card" data-category="mutual-funds">
+            <i class="fas fa-chart-pie"></i>
+            <h4>Mutual Fund Insights</h4>
+            <span>2 articles</span>
+          </div>
+          <div class="category-card" data-category="personal-finance">
+            <i class="fas fa-wallet"></i>
+            <h4>Personal Finance Tips</h4>
+            <span>2 articles</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-posts" style="padding-top: 60px;">
+      <div class="container">
+        <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 30px;">Latest Articles</h3>
+        <div class="posts-grid" id="blog-posts-grid">
+          <!-- Post 1 -->
+          <article class="post-card fade-in" data-category="market-analysis">
+            <div class="post-image"><i class="fas fa-newspaper"></i></div>
+            <div class="post-content">
+              <span class="post-tag">Stock Market Analysis</span>
+              <h3>Understanding Market Cycles: A Guide for Long-Term Investors</h3>
+              <p>Learn how market cycles work and why patience is the key to wealth creation in equity markets.</p>
+              <div class="post-meta">
+                <span><i class="fas fa-calendar"></i> Jun 15, 2026</span>
+                <span><i class="fas fa-clock"></i> 5 min read</span>
+              </div>
+            </div>
+          </article>
+          <!-- Post 2 -->
+          <article class="post-card fade-in" data-category="mutual-funds">
+            <div class="post-image"><i class="fas fa-piggy-bank"></i></div>
+            <div class="post-content">
+              <span class="post-tag">Mutual Fund Insights</span>
+              <h3>SIP vs Lump Sum: Which Strategy Works Better?</h3>
+              <p>A detailed comparison of systematic investment plans versus lump sum investments based on historical data.</p>
+              <div class="post-meta">
+                <span><i class="fas fa-calendar"></i> Jun 10, 2026</span>
+                <span><i class="fas fa-clock"></i> 4 min read</span>
+              </div>
+            </div>
+          </article>
+          <!-- Post 3 -->
+          <article class="post-card fade-in" data-category="personal-finance">
+            <div class="post-image"><i class="fas fa-chart-simple"></i></div>
+            <div class="post-content">
+              <span class="post-tag">Investment Strategies</span>
+              <h3>Building a Diversified Portfolio for Indian Investors</h3>
+              <p>How to allocate assets across equity, debt, gold, and real estate for optimal risk-adjusted returns.</p>
+              <div class="post-meta">
+                <span><i class="fas fa-calendar"></i> Jun 5, 2026</span>
+                <span><i class="fas fa-clock"></i> 6 min read</span>
+              </div>
+            </div>
+          </article>
+          <!-- Post 4 -->
+          <article class="post-card fade-in" data-category="personal-finance">
+            <div class="post-image"><i class="fas fa-receipt"></i></div>
+            <div class="post-content">
+              <span class="post-tag">Tax Saving Strategies</span>
+              <h3>Maximize Your Tax Savings with ELSS Mutual Funds</h3>
+              <p>Everything you need to know about Equity Linked Savings Schemes and how they can reduce your tax burden.</p>
+              <div class="post-meta">
+                <span><i class="fas fa-calendar"></i> May 28, 2026</span>
+                <span><i class="fas fa-clock"></i> 4 min read</span>
+              </div>
+            </div>
+          </article>
+          <!-- Post 5 -->
+          <article class="post-card fade-in" data-category="mutual-funds">
+            <div class="post-image"><i class="fas fa-shield-halved"></i></div>
+            <div class="post-content">
+              <span class="post-tag">Emergency Fund Tips</span>
+              <h3>Emergency Fund: How Much Should You Really Save?</h3>
+              <p>Financial experts recommend 6-12 months of expenses. Here is how to calculate your ideal emergency corpus.</p>
+              <div class="post-meta">
+                <span><i class="fas fa-calendar"></i> May 20, 2026</span>
+                <span><i class="fas fa-clock"></i> 3 min read</span>
+              </div>
+            </div>
+          </article>
+          <!-- Post 6 -->
+          <article class="post-card fade-in" data-category="market-analysis">
+            <div class="post-image"><i class="fas fa-building-columns"></i></div>
+            <div class="post-content">
+              <span class="post-tag font-bold">RBI Policy Update</span>
+              <h3>RBI Policy Update: What It Means for Your Investments</h3>
+              <p>An analysis of the latest monetary policy decisions and their impact on fixed income and equity markets.</p>
+              <div class="post-meta">
+                <span><i class="fas fa-calendar"></i> May 15, 2026</span>
+                <span><i class="fas fa-clock"></i> 5 min read</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer Box -->
+    <section class="disclaimer">
+      <div class="container">
+        <div class="disclaimer-box fade-in">
+          <i class="fas fa-exclamation-triangle"></i>
+          <div>
+            <h4>Disclaimer</h4>
+            <p>Past performance is not indicative of future results. Investments are subject to market risks. Please read all scheme-related documents carefully before investing. The content on this blog is for educational and informational purposes only and should not be construed as financial advice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABOUT SLIDE -->
+  <div class="slide" data-slide="about">
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="about-mission">
+      <div class="container">
+        <div class="section-title">
+          <h2>About Wealth Genius</h2>
+          <p>A financial services and wealth management company committed to helping investors achieve their financial goals through disciplined investing and strategic financial planning.</p>
+        </div>
+        <div class="mission-grid">
+          <div class="mission-card fade-in">
+            <div class="mission-icon"><i class="fas fa-eye"></i></div>
+            <h3>Our Vision</h3>
+            <p>To become one of India's most trusted financial advisory and wealth management brands, recognized for integrity, client success, and innovative financial solutions that empower individuals and families to build lasting wealth.</p>
+          </div>
+          <div class="mission-card fade-in">
+            <div class="mission-icon"><i class="fas fa-bullseye"></i></div>
+            <h3>Our Mission</h3>
+            <p>To provide transparent, research-driven, and client-focused financial solutions. We simplify investing and deliver reliable guidance that creates long-term wealth for our clients through personalized strategies and disciplined execution.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="founder" id="founder-details">
+      <div class="container">
+        <div class="founder-grid">
+          <div class="founder-image fade-in">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <div class="fade-in">
+            <span class="founder-tag">Founder</span>
+            <h2>Parshva Shah</h2>
+            <p>Certified Financial Professional and Wealth Consultant with expertise in stock market investing, mutual funds, financial planning, and wealth management. Parshva Shah founded Wealth Genius with a vision to make quality financial guidance and research accessible to every Indian investor.</p>
+            <div class="founder-badges">
+              <span class="founder-badge"><i class="fas fa-award"></i> Certified Financial Advisor</span>
+              <span class="founder-badge"><i class="fas fa-chart-line"></i> 5+ Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="values" id="core-values">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Core Values</h2>
+          <p>The principles that guide every decision we make and every relationship we build.</p>
+        </div>
+        <div class="values-grid">
+          <div class="value-card fade-in">
+            <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Integrity</h3>
+            <p>We uphold the highest ethical standards in every portfolio recommendation, ensuring client interest always comes first.</p>
+          </div>
+          <div class="value-card fade-in">
+            <div class="value-icon"><i class="fas fa-eye"></i></div>
+            <h3>Transparency</h3>
+            <p>Clear, honest, and plain-English communication about fund costs, asset classes, risks, and performance updates.</p>
+          </div>
+          <div class="value-card fade-in">
+            <div class="value-icon"><i class="fas fa-heart"></i></div>
+            <h3>Client-First Approach</h3>
+            <p>Your unique circumstances, timeline, family needs, and risk profile form the basis of our advisory actions.</p>
+          </div>
+          <div class="value-card fade-in">
+            <div class="value-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Long-Term Wealth Creation</h3>
+            <p>We guide investors away from speculative hype and focus them on stable compounding instruments and tax optimization.</p>
+          </div>
+          <div class="value-card fade-in">
+            <div class="value-icon"><i class="fas fa-book-open"></i></div>
+            <h3>Continuous Learning</h3>
+            <p>Constantly upgrading sector research, analyzing corporate statements, and interpreting monetary changes to your benefit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTACT SLIDE -->
+  <div class="slide" data-slide="contact">
+    <!-- CONTACT US SECTION -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Contact Wealth Genius</h2>
+          <p>Get in touch with our experts for personalized financial guidance. We are here to help you achieve your financial goals.</p>
+        </div>
+        <div class="contact-grid">
+          <!-- Form -->
+          <div class="contact-form fade-in">
+            <h2>Send Us a Message</h2>
+            <form id="lead-contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Name <span>*</span></label>
+                  <input type="text" id="contact-name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-phone">Mobile Number <span>*</span></label>
+                  <input type="tel" id="contact-phone" placeholder="+91 98765 43210" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-email">Email Address <span>*</span></label>
+                  <input type="email" id="contact-email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-city">City</label>
+                  <input type="text" id="contact-city" placeholder="Your city">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-service">Service Interested In</label>
+                <select id="contact-service">
+                  <option value="">Select a service</option>
+                  <option value="Demat Account Opening">Demat Account Opening</option>
+                  <option value="Equity & Trading Guidance">Equity & Trading Guidance</option>
+                  <option value="Mutual Fund Advisory">Mutual Fund Advisory</option>
+                  <option value="Portfolio Management">Portfolio Management Support</option>
+                  <option value="Financial Planning">Financial Planning</option>
+                  <option value="Tax Planning">Tax Planning</option>
+                  <option value="Fixed Deposits">Fixed Deposits</option>
+                  <option value="Loans">Loans</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" rows="4" placeholder="Tell us about your financial goals..."></textarea>
+              </div>
+              <div class="form-btns">
+                <button type="submit" class="btn btn-primary" id="form-submit-btn"><i class="fas fa-paper-plane"></i> Submit Inquiry</button>
+                <a href="https://wa.me/919326105284" target="_blank" rel="noopener" class="btn" style="background-color: #25d366; color: white;"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+              </div>
+            </form>
+          </div>
+
+          <!-- Side Info Details -->
+          <div class="contact-info">
+            <div class="info-card fade-in">
+              <h3>Contact Information</h3>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-phone"></i></div>
+                <div class="info-details">
+                  <p>Phone</p>
+                  <a href="tel:+919326105284">+91 93261 05284</a>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                <div class="info-details">
+                  <p>Email</p>
+                  <a href="mailto:info@wealthgenius.in">info@wealthgenius.in</a>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="info-details">
+                  <p>Address</p>
+                  <p>Ahmedabad, Gujarat, India</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"><i class="fas fa-clock"></i></div>
+                <div class="info-details">
+                  <p>Business Hours</p>
+                  <p>Monday to Saturday<br>9:00 AM to 7:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Card -->
+            <div class="info-card fade-in">
+              <h3>Connect With Us</h3>
+              <div class="social-btns">
+                <a href="#" class="social-btn"><i class="fab fa-linkedin" style="color: #0077b5;"></i> LinkedIn</a>
+                <a href="#" class="social-btn"><i class="fab fa-instagram" style="color: #e1306c;"></i> Instagram</a>
+                <a href="https://wa.me/919326105284" target="_blank" rel="noopener" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://t.me/thewealthgeniuscommunity" target="_blank" rel="noopener" class="social-btn telegram"><i class="fab fa-telegram-plane"></i> Telegram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Map Integration Section -->
+    <section class="map-section">
+      <div class="container">
+        <div class="map-placeholder fade-in">
+          <!-- We can embed a real Google Map iframe targeting Ahmedabad, Gujarat, India for exceptional realism. -->
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117500.59868731388!2d72.50236465476686!3d23.023242111166708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fccd11d0d1e1f29!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade" 
+            title="Ahmedabad, Gujarat Office Map">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <div class="logo-box">WG</div>
+            <span>Wealth Genius</span>
+          </a>
+          <p>Your trusted partner in wealth creation. Helping individuals and families achieve their financial goals through smart investing, mutual funds, SIP and tax optimization strategies.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/919326105284" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#calculator">SIP Calculator</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Demat Account Opening</a></li>
+            <li><a href="#services">Mutual Funds Advisory</a></li>
+            <li><a href="#services">Equity & Trading Support</a></li>
+            <li><a href="#services">Tax Planning</a></li>
+            <li><a href="#services">Loans & Mortgages</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <ul class="footer-links" style="margin-bottom: 24px;">
+            <li><a href="tel:+919326105284"><i class="fas fa-phone" style="margin-right: 8px;"></i>+91 93261 05284</a></li>
+            <li><a href="mailto:info@wealthgenius.in"><i class="fas fa-envelope" style="margin-right: 8px;"></i>info@wealthgenius.in</a></li>
+            <li><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i>Ahmedabad, Gujarat, India</li>
+          </ul>
+          <h4>Associated Partners</h4>
+          <div class="footer-partners">
+            <span>Angel One</span>
+            <span>NJ Wealth</span>
+            <span>HDFC Life</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Disclaimer: Mutual Fund investments are subject to market risks. Please read all scheme-related documents carefully before investing. Wealth Genius provides educational and research-driven guidance. Investment decisions should be taken after considering individual financial circumstances and risk appetite.</p>
+        <p>Copyright &copy; 2026 Wealth Genius. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script for functionality -->
+  <script src="script.js"></script>
+</body>
+</html>
